@@ -1,0 +1,10 @@
+best_model.pth
+.idea/.gitignore
+.idea/misc.xml
+.idea/modules.xml
+.idea/other.xml
+.idea/VGG.iml
+.idea/inspectionProfiles/profiles_settings.xml
+.idea/inspectionProfiles/Project_Default.xml
+.vscode/settings.json
+__pycache__/model.cpython-39.pyc
